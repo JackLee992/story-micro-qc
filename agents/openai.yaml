@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Micro QC"
+  short_description: "识别小说章节精修中的突兀对白、信息越界、动作重复和模板腔"
+  default_prompt: "Use $story-micro-qc to scan this chapter for abrupt dialogue, information-boundary leaks, repeated actions, and template-like prose before editing."
